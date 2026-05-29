@@ -1,0 +1,3 @@
+variant,avg_bleu,avg_rouge_l,avg_embedding_similarity,retrieval_hit_rate,grounded_rate,refusal_accuracy,avg_latency_ms,avg_cost_idr
+A,0.3865,0.4313,0.0,0.6286,1.0,0.7429,1882.06,3.2655
+B,0.3882,0.4322,0.0,0.6286,1.0,0.7429,2996.94,3.2649
